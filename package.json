@@ -1,0 +1,19 @@
+{
+  "name": "career-skill-gap",
+  "version": "1.0.0",
+  "description": "Career Skill Gap Analyzer - Root Project",
+  "main": "index.js",
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run start:frontend\"",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm install && npm run install:backend && npm run install:frontend",
+    "clean:install": "Remove-Item -Path node_modules, backend/node_modules, frontend/node_modules -Recurse -Force -ErrorAction SilentlyContinue && npm run install:all"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

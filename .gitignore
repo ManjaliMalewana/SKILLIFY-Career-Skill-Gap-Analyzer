@@ -1,0 +1,75 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Production build
+build/
+dist/
+out/
+
+# Logs
+logs/
+*.log
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Backup archives
+*.zip
+*.rar
+*.7z
+
+# Duplicate project folder
+/career-skill-gap/
+
+# Database backups
+*.bson
+*.archive
+dump/
+backup/
+backups/
+
+# Private user uploads
+backend/uploads/
+
+# Test coverage
+coverage/
+
+# Cache files
+.cache/
+
+# Private database export
+/backend/db_dump.json
+# Local documentation backup
+/README.backup.txt
+
+# Database export utility
+/backend/dumpDb.js
+
+# Development-only patch scripts
+/backend/patch*.js
+/backend/patch*.ps1
+/frontend/patch*.js
+/frontend/patch*.ps1
+/frontend/fix.js
+
